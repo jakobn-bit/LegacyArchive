@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "dev:pg": "node server.postgres.js",
+    "migrate:json": "node migrate-json-to-postgres.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "multer": "latest",
+    "pg": "latest",
+    "xlsx": "latest"
+  }
+}
